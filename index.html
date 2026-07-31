@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゴルフ練シミュレーション — サポート</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; padding: 40px 20px 80px; max-width: 760px;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+               "Noto Sans JP", sans-serif;
+  line-height: 1.85; color: #1c2430; background: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #e6ecf3; background: #10151c; }
+  a { color: #6ec6ff; }
+  .card { background: #1a212b !important; border-color: #2c3644 !important; }
+  .hero { background: linear-gradient(160deg, #101e34, #09111e) !important; }
+}
+.hero {
+  background: linear-gradient(160deg, #16304f, #0b1524);
+  color: #fff; border-radius: 18px; padding: 32px 26px; margin-bottom: 32px;
+}
+.hero h1 { margin: 0 0 6px; font-size: 1.7rem; }
+.hero p { margin: 0; opacity: .85; }
+h2 { font-size: 1.15rem; margin: 2.2em 0 .5em; padding-bottom: .3em;
+     border-bottom: 1px solid rgba(128,128,128,.3); }
+h3 { font-size: 1rem; margin: 1.6em 0 .3em; }
+.card { background: #f4f6f9; border: 1px solid #dbe2ea; border-radius: 10px;
+        padding: 14px 18px; margin: 1em 0; }
+.links { display: flex; gap: 12px; flex-wrap: wrap; margin: 1.2em 0; }
+.links a {
+  display: inline-block; padding: 10px 18px; border-radius: 999px;
+  background: #1c6fd0; color: #fff; text-decoration: none; font-weight: 600;
+}
+ul { padding-left: 1.3em; }
+code { font-size: .9em; background: rgba(128,128,128,.15); padding: 1px 5px;
+       border-radius: 4px; }
+footer { margin-top: 3em; font-size: .85rem; color: #7a8798; }
+.lang { margin: 2.5em 0 0; padding-top: 1.5em;
+        border-top: 2px solid rgba(128,128,128,.3); }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>ゴルフ練シミュレーション</h1>
+  <p>練習場で打った1球が、そのままコースの1打になる。</p>
+</div>
+
+<p>
+練習場で実際に打ったショットの結果（飛距離・左右のズレ・弾道の高さ）を入力すると、
+その内容どおりにバーチャルコース上をボールが飛びます。打ちっぱなしの1球を
+そのままラウンドとして記録・分析できるアプリです。
+</p>
+
+<div class="links">
+  <a href="./privacy.html">プライバシーポリシー</a>
+  <a href="./terms.html">利用規約</a>
+</div>
+
+<h2>お問い合わせ</h2>
+<div class="card">
+  <p style="margin:0">
+    ご不明な点、不具合のご報告、ご要望は下記までご連絡ください。<br>
+    <a href="mailto:TEngineerDevelop0007@gmail.com">TEngineerDevelop0007@gmail.com</a>
+  </p>
+  <p style="margin:.6em 0 0; font-size:.9rem; opacity:.8">
+    不具合のご報告の際は、<strong>端末の機種・iOSのバージョン・どの画面で起きたか</strong>を
+    お知らせいただけると調査がはやく進みます。
+  </p>
+</div>
+
+<h2>よくあるご質問</h2>
+
+<h3>入力した飛距離どおりに飛びません</h3>
+<p>
+入力していただく距離は<strong>トータル（キャリー＋ラン）</strong>です。
+コース上のオレンジの棒は<strong>キャリー地点</strong>を示すため、棒は入力値より
+手前に立ちます。また、打ち上げ・打ち下ろしのあるホールでは、
+残り距離の横に「実質」距離が表示されます。実際に必要なのはこちらの距離です。
+</p>
+
+<h3>ラフから打つと距離が落ちますか</h3>
+<p>
+総距離はほとんど変わりませんが、キャリーが約1割短くなり、そのぶんランが出ます。
+セミラフではさらに小さく、約3%です。
+</p>
+
+<h3>パットは打たないのですか</h3>
+<p>
+グリーンに乗った時点で、ピンまでの残り距離に応じてパット数が自動的に決まります
+（みなしパット）。何メートルなら1パットとするかは、設定画面でご自身の感覚に
+合わせて変更できます。
+</p>
+
+<h3>記録が消えてしまいました</h3>
+<p>
+設定画面のiCloudバックアップを有効にしていれば、同じApple IDの端末で復元できます。
+バックアップを使っていない場合、端末内のデータはアプリを削除すると失われます。
+</p>
+
+<h3>9ホールだけ回りたい</h3>
+<p>
+ラウンド範囲でOUT 9H / IN 9Hを選べます。ただし9ホールのラウンドは、
+平均スコアやハンディキャップの集計には反映されません。
+</p>
+
+<h3>広告を消したい</h3>
+<p>
+有料プラン（サブスクリプション）にご加入いただくと、バナー広告と全画面広告が
+表示されなくなります。
+</p>
+
+<h3>有料コースを1回だけ試したい</h3>
+<p>
+1ラウンド券（18ホール）またはハーフ券（9ホール）をご購入いただくと、
+サブスクリプションに加入しなくても有料コースを回れます。券はラウンド開始時に
+1枚消費され、中断して再開する分には追加の費用はかかりません。
+</p>
+
+<!-- ============================ English ============================ -->
+<div class="lang">
+<h1>Golf Practice Simulator — Support</h1>
+<p>
+Enter the result of a shot you actually hit at the driving range — distance,
+left/right miss and trajectory height — and the ball flies accordingly on a
+virtual course, so your range session becomes a recorded round.
+</p>
+
+<div class="links">
+  <a href="./privacy.html">Privacy Policy</a>
+  <a href="./terms.html">Terms of Service</a>
+</div>
+
+<h2>Contact</h2>
+<div class="card">
+  <p style="margin:0">
+    For questions, bug reports or requests:<br>
+    <a href="mailto:TEngineerDevelop0007@gmail.com">TEngineerDevelop0007@gmail.com</a>
+  </p>
+  <p style="margin:.6em 0 0; font-size:.9rem; opacity:.8">
+    For bug reports, please include your <strong>device model, iOS version and
+    which screen it happened on</strong>.
+  </p>
+</div>
+
+<h2>FAQ</h2>
+
+<h3>The ball doesn't travel as far as the distance I entered</h3>
+<p>
+The distance you enter is the <strong>total</strong> (carry plus roll). The
+orange pole on the course marks the <strong>carry</strong> point, so it stands
+short of the figure you entered. On uphill and downhill holes, a "plays like"
+distance is shown next to the remaining distance — that is the distance you
+actually need.
+</p>
+
+<h3>Does the rough cost distance?</h3>
+<p>
+Total distance changes very little, but carry is about 10% shorter and the ball
+runs more. From semi-rough the effect is smaller, around 3%.
+</p>
+
+<h3>Why don't I putt?</h3>
+<p>
+Once you are on the green, the number of putts is decided automatically from the
+distance to the pin. You can adjust the one-putt distance in Settings.
+</p>
+
+<h3>I lost my records</h3>
+<p>
+If iCloud backup is enabled in Settings, you can restore them on a device signed
+in to the same Apple ID. Without backup, data is lost when the App is deleted.
+</p>
+
+<h3>Can I play just 9 holes?</h3>
+<p>
+Yes — choose OUT 9H or IN 9H. Note that 9-hole rounds are not counted towards
+your average score or handicap.
+</p>
+
+<h3>How do I remove ads?</h3>
+<p>Subscribe to the paid plan; banner and full-screen ads are then hidden.</p>
+
+<h3>I only want to try a paid course once</h3>
+<p>
+Buy a round ticket (18 holes) or a half-round ticket (9 holes). One is consumed
+when you start a round; resuming a paused round costs nothing extra.
+</p>
+</div>
+
+<footer>
+  &copy; 2026 ゴルフ練シミュレーション
+</footer>
+
+</body>
+</html>
